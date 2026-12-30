@@ -55,7 +55,7 @@ assert(loadstring, "executor missing loadstring")
 -- Configure LICENSE_API with your deployed licensing API URL.
 --==================================================================
 local LICENSE_CONFIG = {
-    API = "https://bot-licensing.asrobloxplayz.workers.dev",,
+    API = "https://bot-licensing.asrobloxplayz.workers.dev",
     WORKSPACE = "XREZT",
     DEVICE_FILE = "XREZT/device.id",
     LICENSE_FILE = "XREZT/license.json",
